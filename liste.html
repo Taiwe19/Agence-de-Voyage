@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Liste des Voyages
+        </title>
+        <meta charset="UTF-8">
+        <style>
+            body{ font-family: Arial; margin: 40px;}
+            table { border-collapse: collapse; width: 100%;}
+            th,td { border: 1px solid #ddd; padding: 8px; text-align: left;}
+            th { background-color: #f2f2f2;}
+        </style>
+    </head>
+    <body>
+        <h2>
+            reservations enregistrees
+        </h2>
+        <table>
+            <tr>
+                <th>Nom</th><th>Numero</th><th>Destination</th>
+                <th>Depart</th><th>Retour</th><th>Insription</th>
+            </tr>
+            {% for v in voyages % }
+            <th>
+                <td>{{v[0]}}</td><td>{{v[1]}}</td><td>{{v[2]}}</td>
+                <th>{{v[3]}}</th><th>{{v[4]}}</th><th>{{v[5]}}</th>
+            </th>
+            { % endfor % }
+        </table>
+        <br>
+        <a href="/">Nouvelle reservation</a>
+    </body>
+</html>
